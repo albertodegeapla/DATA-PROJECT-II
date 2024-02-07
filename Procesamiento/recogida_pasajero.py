@@ -9,6 +9,8 @@ import logging
 from google.cloud import bigquery
 from google.cloud import storage
 
+import utils.transport
+import utils.session
 # Este script escucha de dos topics a la vez, coches y pasajeros, y dependiendo de ciertas reglas
 # ...como son la distancia entre coordenadas, entre destinos, rango de alcance y precio, decidimos
 # ...si el coche recoge o no al pasajero. Una vez hecho, actualiza en la base de datos.
